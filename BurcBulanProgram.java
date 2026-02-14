@@ -143,6 +143,9 @@ public class BurcBulanProgram {
                     System.out.print("Geçersiz Bir Gün Girdiniz!");
                 }
                 break;
+            default:
+                System.out.print("Geçersiz Bir Ay Girdiniz!");
+                
 
         }
     }
